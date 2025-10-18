@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "devtools": {
+    "enabled": true,
+    "features": {
+      "network": true,
+      "console": true,
+      "elements": true,
+      "sources": true,
+      "performance": true,
+      "memory": true,
+      "application": true,
+      "security": true
+    }
+  }
+}
